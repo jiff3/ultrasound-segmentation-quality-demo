@@ -1,0 +1,18 @@
+seed: 42
+data:
+  root: data/synthetic_camus
+  image_size: 128
+  val_fraction: 0.25
+  num_classes: 4
+  max_patients: 12
+training:
+  epochs: 1
+  batch_size: 2
+  learning_rate: 0.001
+  base_channels: 16
+  num_workers: 0
+  device: auto
+  augment: false
+  overfit_batch: false
+outputs:
+  out_dir: outputs/smoke

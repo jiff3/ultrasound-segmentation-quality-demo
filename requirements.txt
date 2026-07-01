@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-image
+Pillow
+matplotlib
+PyYAML
+SimpleITK
+nibabel
+streamlit
+tqdm
+pytest
+ruff

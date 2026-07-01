@@ -1,0 +1,6 @@
+app:
+  title: Ultrasound Segmentation Quality Demo
+  default_data_root: data/synthetic_camus
+  default_checkpoint: outputs/smoke/best_model.pt
+  image_size: 256
+  disclaimer: "Educational/research demo only. Not a clinical tool."

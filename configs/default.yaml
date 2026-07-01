@@ -1,0 +1,18 @@
+seed: 42
+data:
+  root: data/camus
+  image_size: 256
+  val_fraction: 0.2
+  num_classes: 4
+  max_patients:
+training:
+  epochs: 25
+  batch_size: 4
+  learning_rate: 0.001
+  base_channels: 16
+  num_workers: 0
+  device: auto
+  augment: false
+  overfit_batch: false
+outputs:
+  out_dir: outputs/default

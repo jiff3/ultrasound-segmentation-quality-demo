@@ -1,0 +1,58 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.pytest_cache_local/
+.pytest_tmp/
+.ruff_cache/
+.mypy_cache/
+.tmp/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Data and generated outputs
+data/camus/
+data/CAMUS/
+data/raw/
+data/processed/
+data/synthetic_camus/
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+outputs/*
+!outputs/.gitkeep
+runs/
+wandb/
+
+# Large model artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# IDE, OS, and local tooling
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+.agents/

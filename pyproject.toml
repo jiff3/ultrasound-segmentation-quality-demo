@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "us-quality"
+version = "0.1.0"
+description = "Educational demo for ultrasound segmentation and quality feedback with CAMUS-style data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "ultrasound-segmentation-quality-demo contributors" }
+]
+keywords = ["ultrasound", "segmentation", "quality", "streamlit", "pytorch"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "torch",
+  "torchvision",
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-image",
+  "Pillow",
+  "matplotlib",
+  "PyYAML",
+  "SimpleITK",
+  "nibabel",
+  "streamlit",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "ruff",
+]
+
+[project.urls]
+Homepage = "https://github.com/jiff3/ultrasound-segmentation-quality-demo"
+Repository = "https://github.com/jiff3/ultrasound-segmentation-quality-demo"
+
+[project.scripts]
+us-quality = "us_quality.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "--basetemp=.pytest_tmp"
+cache_dir = ".pytest_cache_local"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
