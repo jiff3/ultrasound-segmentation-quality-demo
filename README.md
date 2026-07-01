@@ -250,7 +250,7 @@ The table below is from a local synthetic smoke run using `bash scripts/run_smok
 | Validation samples | 8 |
 | Validation loss | 1.985 |
 
-To generate a README-ready table from your own run:
+To generate a detailed table from your own run:
 
 ```bash
 python scripts/make_results_table.py \
